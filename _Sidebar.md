@@ -8,5 +8,6 @@
 - [Administration](Administration)
 - [Versions et mises à jour](Versions-et-mises-a-jour)
 - [Dépannage](Depannage)
+- [Versions et releases](Versions-et-releases)
 
 [Code source et releases](https://github.com/Installation-04/Techbase)
