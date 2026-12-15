@@ -19,6 +19,7 @@
 | consulter ou remplir la fiche d'un client | [La fiche client](Fiche-client) |
 | planifier et suivre des interventions | [Bons de service](Bons-de-service) |
 | voir mes interventions du jour depuis mon téléphone | [Ma journée](Ma-journee) |
+| continuer à travailler sans réseau | [Mode hors ligne](Mode-hors-ligne) |
 | faire signer un rapport au client et produire un PDF | [Rapports d'intervention](Rapports-d-intervention) |
 | ne plus oublier une maintenance ni un EPI expiré | [Maintenance et rappels](Maintenance-et-rappels) |
 | retrouver une information vite, être alerté | [Recherche et notifications](Recherche-et-notifications) |
@@ -44,6 +45,7 @@
 - [Rapports d'intervention](Rapports-d-intervention) — travaux, pièces, temps, signature du client, PDF
 - [Maintenance et rappels](Maintenance-et-rappels) — cycles, report automatique, alertes de l'accueil, EPI expirés
 - [Recherche et notifications](Recherche-et-notifications) — recherche globale, cloche, courriels
+- [Mode hors ligne](Mode-hors-ligne) — travailler sans réseau : changements mis en file d'attente puis envoyés tout seuls
 - [Mode sombre](Mode-sombre) — thème clair, sombre ou automatique
 
 ## Pour comprendre le projet

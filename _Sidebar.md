@@ -18,6 +18,7 @@
 - [Rapports d'intervention](Rapports-d-intervention)
 - [Maintenance et rappels](Maintenance-et-rappels)
 - [Recherche et notifications](Recherche-et-notifications)
+- [Mode hors ligne](Mode-hors-ligne)
 - [Mode sombre](Mode-sombre)
 
 **Projet**
